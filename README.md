@@ -1,7 +1,7 @@
 # Personal Portfolio (Express + MongoDB)
 
 ## Structure
-- `public/` frontend (HTML, CSS, JS)
+- `Farhan/` frontend (HTML, CSS, JS)
 - `server.js` Express API + static hosting
 - `seed.js` inserts sample projects
 - `vercel.json` Vercel deployment config
